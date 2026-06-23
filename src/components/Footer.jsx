@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone, Mail, MapPin, ExternalLink, ShieldCheck } from "lucide-react";
+import { Phone, Mail, MapPin, ExternalLink, ShieldCheck, Facebook, Instagram, Linkedin } from "lucide-react";
 import Image from "next/image";
 
 export default function Footer() {
@@ -20,9 +20,9 @@ export default function Footer() {
   ];
 
   const socials = [
-    { name: "Facebook", href: "https://www.facebook.com/packet.lab.2025" },
-    { name: "Instagram", href: "https://www.instagram.com/packet_lab_/" },
-    { name: "LinkedIn", href: "https://www.linkedin.com/company/packet-lab" },
+    { name: "Facebook", href: "https://www.facebook.com/packet.lab.2025", icon: Facebook },
+    { name: "Instagram", href: "https://www.instagram.com/packet_lab_/", icon: Instagram },
+    /* { name: "LinkedIn", href: "https://www.linkedin.com/company/packet-lab", icon: Linkedin }, */
   ];
 
   return (
@@ -127,19 +127,22 @@ export default function Footer() {
             &copy; {currentYear} PacketLab Academy. All rights reserved. Registered educational consultancy.
           </p>
 
-          <div className="flex items-center gap-6">
-            {socials.map((social) => (
-              <a
-                key={social.name}
-                href={social.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xs hover:text-white transition-colors flex items-center gap-0.5"
-              >
-                {social.name}
-                <ExternalLink className="w-2.5 h-2.5" />
-              </a>
-            ))}
+          <div className="flex items-center gap-3">
+            {socials.map((social) => {
+              const Icon = social.icon;
+              return (
+                <a
+                  key={social.name}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-8 h-8 rounded-full bg-slate-900 hover:bg-brand-blue border border-slate-800 hover:border-brand-blue flex items-center justify-center text-slate-400 hover:text-white transition-all duration-200"
+                  aria-label={social.name}
+                >
+                  <Icon className="w-4 h-4" />
+                </a>
+              );
+            })}
           </div>
         </div>
 
