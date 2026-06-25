@@ -31,10 +31,10 @@ export default function AboutPage() {
     <>
       <Navbar />
 
-      <main className="flex-1 pt-24">
+      <main className="flex-1">
         
         {/* Hero Section */}
-        <section className="relative bg-gradient-to-b from-brand-navy to-slate-950 text-white py-24 overflow-hidden border-b border-slate-900">
+        <section className="relative bg-gradient-to-b from-brand-navy to-slate-950 text-white pt-32 pb-24 overflow-hidden border-b border-slate-900">
           <NetworkBackground />
           <div className="absolute inset-0 bg-slate-950/20" />
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">

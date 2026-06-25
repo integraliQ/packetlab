@@ -417,7 +417,7 @@ export default function Home() {
 
             <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
 
-              <div className="bg-white p-6 rounded-xl border border-slate-205/10">
+              <div className="bg-white p-6 rounded-xl border border-slate-200/50">
                 <span className="text-brand-cyan font-bold text-xs">Step 01</span>
                 <h4 className="font-bold text-slate-850 mt-2 mb-1">Theory</h4>
                 <p className="text-xs text-slate-500 mt-1 leading-relaxed">
@@ -425,7 +425,7 @@ export default function Home() {
                 </p>
               </div>
 
-              <div className="bg-white p-6 rounded-xl border border-slate-205/10">
+              <div className="bg-white p-6 rounded-xl border border-slate-200/50">
                 <span className="text-brand-cyan font-bold text-xs">Step 02</span>
                 <h4 className="font-bold text-slate-850 mt-2 mb-1">Practical Labs</h4>
                 <p className="text-xs text-slate-500 mt-1 leading-relaxed">
@@ -433,7 +433,7 @@ export default function Home() {
                 </p>
               </div>
 
-              <div className="bg-white p-6 rounded-xl border border-slate-205/10">
+              <div className="bg-white p-6 rounded-xl border border-slate-200/50">
                 <span className="text-brand-cyan font-bold text-xs">Step 03</span>
                 <h4 className="font-bold text-slate-850 mt-2 mb-1">Assignments</h4>
                 <p className="text-xs text-slate-500 mt-1 leading-relaxed">
@@ -441,7 +441,7 @@ export default function Home() {
                 </p>
               </div>
 
-              <div className="bg-white p-6 rounded-xl border border-slate-205/10">
+              <div className="bg-white p-6 rounded-xl border border-slate-200/50">
                 <span className="text-brand-cyan font-bold text-xs">Step 04</span>
                 <h4 className="font-bold text-slate-850 mt-2 mb-1">Certification Prep</h4>
                 <p className="text-xs text-slate-500 mt-1 leading-relaxed">
@@ -449,7 +449,7 @@ export default function Home() {
                 </p>
               </div>
 
-              <div className="bg-white p-6 rounded-xl border border-slate-205/10">
+              <div className="bg-white p-6 rounded-xl border border-slate-200/50">
                 <span className="text-brand-cyan font-bold text-xs">Step 05</span>
                 <h4 className="font-bold text-slate-850 mt-2 mb-1">Career Guidance</h4>
                 <p className="text-xs text-slate-500 mt-1 leading-relaxed">

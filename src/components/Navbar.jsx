@@ -73,10 +73,16 @@ export default function Navbar() {
               <img src="/images/logo.png" alt="PLLogo" className="w-10 h-10 rounded-lg object-cover" />
             </div>
             <div className="flex flex-col">
-              <span className="font-bold text-xl leading-none text-brand-navy tracking-tight group-hover:text-brand-blue transition-colors">
-                Packet<span className="text-brand-blue">Lab</span>
+              <span className={`font-bold text-xl leading-none tracking-tight transition-colors ${
+                isScrolled 
+                  ? "text-brand-navy group-hover:text-brand-blue" 
+                  : "text-white group-hover:text-brand-cyan"
+              }`}>
+                Packet<span className={isScrolled ? "text-brand-blue" : "text-brand-cyan"}>Lab</span>
               </span>
-              <span className="text-[10px] font-semibold tracking-[0.25em] text-slate-500 uppercase leading-none mt-1">
+              <span className={`text-[10px] font-semibold tracking-[0.25em] uppercase leading-none mt-1 transition-colors ${
+                isScrolled ? "text-slate-500" : "text-slate-300"
+              }`}>
                 Networking Academy
               </span>
             </div>
@@ -87,8 +93,8 @@ export default function Navbar() {
             <Link
               href="/"
               className={`text-sm font-semibold tracking-wide transition-colors ${pathname === "/"
-                ? "text-brand-blue"
-                : "text-slate-600 hover:text-brand-blue"
+                ? (isScrolled ? "text-brand-blue" : "text-brand-cyan")
+                : (isScrolled ? "text-slate-600 hover:text-brand-blue" : "text-slate-300 hover:text-brand-cyan")
                 }`}
             >
               Home
@@ -97,8 +103,8 @@ export default function Navbar() {
             <Link
               href="/about"
               className={`text-sm font-semibold tracking-wide transition-colors ${pathname === "/about"
-                ? "text-brand-blue"
-                : "text-slate-600 hover:text-brand-blue"
+                ? (isScrolled ? "text-brand-blue" : "text-brand-cyan")
+                : (isScrolled ? "text-slate-600 hover:text-brand-blue" : "text-slate-300 hover:text-brand-cyan")
                 }`}
             >
               About Us
@@ -110,8 +116,8 @@ export default function Navbar() {
                 onMouseEnter={() => setIsCoursesDropdownOpen(true)}
                 onClick={() => setIsCoursesDropdownOpen(!isCoursesDropdownOpen)}
                 className={`flex items-center gap-1 text-sm font-semibold tracking-wide transition-colors ${pathname.startsWith("/courses")
-                  ? "text-brand-blue"
-                  : "text-slate-600 hover:text-brand-blue"
+                  ? (isScrolled ? "text-brand-blue" : "text-brand-cyan")
+                  : (isScrolled ? "text-slate-600 hover:text-brand-blue" : "text-slate-300 hover:text-brand-cyan")
                   }`}
               >
                 Programs
@@ -155,8 +161,8 @@ export default function Navbar() {
             <Link
               href="/contact"
               className={`text-sm font-semibold tracking-wide transition-colors ${pathname === "/contact"
-                ? "text-brand-blue"
-                : "text-slate-600 hover:text-brand-blue"
+                ? (isScrolled ? "text-brand-blue" : "text-brand-cyan")
+                : (isScrolled ? "text-slate-600 hover:text-brand-blue" : "text-slate-300 hover:text-brand-cyan")
                 }`}
             >
               Contact
@@ -174,7 +180,11 @@ export default function Navbar() {
 
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 transition-colors"
+              className={`md:hidden p-2 rounded-lg transition-colors ${
+                isScrolled 
+                  ? "text-slate-600 hover:bg-slate-100" 
+                  : "text-slate-200 hover:bg-white/10"
+              }`}
               aria-label="Toggle Menu"
             >
               {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}

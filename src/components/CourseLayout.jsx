@@ -33,10 +33,10 @@ export default function CourseLayout({ courseData }) {
     <>
       <Navbar />
 
-      <main className="flex-1 pt-24">
+      <main className="flex-1">
         
         {/* Course Hero Section */}
-        <section className="relative bg-gradient-to-b from-brand-navy to-slate-950 text-white py-20 overflow-hidden">
+        <section className="relative bg-gradient-to-b from-brand-navy to-slate-950 text-white pt-32 pb-20 overflow-hidden">
           <NetworkBackground />
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -98,7 +98,7 @@ export default function CourseLayout({ courseData }) {
                     Book Free Demo Class
                   </Link>
                   <a
-                    href={`https://wa.me/917994142226?text=${encodeURIComponent(`Hi PacketLab, I want to query syllabus and fees for the ${title} program.`)}`}
+                    href={`https://wa.me/919656250000?text=${encodeURIComponent(`Hi PacketLab, I want to query syllabus and fees for the ${title} program.`)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full inline-flex items-center justify-center px-4 py-3 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-800 text-xs font-bold uppercase tracking-wider transition-colors text-center"

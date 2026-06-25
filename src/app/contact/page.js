@@ -52,11 +52,11 @@ export default function ContactPage() {
     <>
       <Navbar />
 
-      <main className="flex-1 pt-24 bg-slate-50 relative">
+      <main className="flex-1 bg-slate-50 relative">
         <div className="grid-pattern absolute inset-0 opacity-40 pointer-events-none" />
 
         {/* Hero title */}
-        <section className="relative bg-gradient-to-b from-brand-navy to-slate-950 text-white py-16 overflow-hidden">
+        <section className="relative bg-gradient-to-b from-brand-navy to-slate-950 text-white pt-32 pb-16 overflow-hidden">
           <NetworkBackground />
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
             <span className="text-brand-cyan text-xs font-bold uppercase tracking-widest bg-brand-blue/20 px-3 py-1 rounded-full border border-brand-blue/30 inline-block mb-3">
